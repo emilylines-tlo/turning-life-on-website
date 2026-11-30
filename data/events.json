@@ -1,5 +1,5 @@
 {
-  "count": 14,
+  "count": 15,
   "events": [
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQzMSwicHVyIjoiYmxvYl9pZCJ9fQ==--7d642733f0c6471e4efc5da82277244bec251396/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
@@ -29,6 +29,29 @@
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
       "virtual_link": "https://meet.google.com/rih-ceub-dth"
+    },
+    {
+      "cover_image_url": null,
+      "description": "Thank you to everyone who came out to hear Dr. Jared Cooney Horvath in November! Two full rooms of parents, educators, and neighbors learning together.\n\nLet's keep the conversation going at our December Reflection Gathering on Wed, Dec 9. It's open to everyone, whether or not you made it to a talk. Please let us know you're coming so we can plan ahead.",
+      "end_time": "2026-12-09T20:00:00-05:00",
+      "external_link": null,
+      "featured": false,
+      "host_name": "Turning Life On | Lex Kids Be Kids",
+      "host_slug": "lex-kids-be-kids",
+      "host_type": "Group",
+      "host_url": "https://www.fournorms.com/turning-life-on/lex-kids-be-kids",
+      "links": {
+        "api_url": "https://www.fournorms.com/api/v1/events/lex-kids-be-kids-december-gathering-reflection.json",
+        "web_url": "https://www.fournorms.com/events/lex-kids-be-kids-december-gathering-reflection"
+      },
+      "location_name": null,
+      "location_notes": null,
+      "slug": "lex-kids-be-kids-december-gathering-reflection",
+      "start_time": "2026-12-09T18:00:00-05:00",
+      "tags": [],
+      "title": "December Jared Cooney Horvath Gathering Reflection",
+      "virtual": false,
+      "virtual_link": null
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQzMywicHVyIjoiYmxvYl9pZCJ9fQ==--97bfcc83df2b921d6f2cf39543c86a903ecfeef9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
@@ -402,5 +425,5 @@
       "virtual_link": null
     }
   ],
-  "updated": "2026-11-30T00:58:13+00:00"
+  "updated": "2026-11-30T19:50:17+00:00"
 }
