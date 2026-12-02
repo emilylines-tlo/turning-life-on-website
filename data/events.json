@@ -31,7 +31,7 @@
       "virtual_link": "https://meet.google.com/rih-ceub-dth"
     },
     {
-      "cover_image_url": null,
+      "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODkzNiwicHVyIjoiYmxvYl9pZCJ9fQ==--77aaa4c1ec8756c21ba5d2f805c37acee8c39704/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/Dec9-Banner-1800x600.png",
       "description": "Thank you to everyone who came out to hear Dr. Jared Cooney Horvath in November! Two full rooms of parents, educators, and neighbors learning together.\n\nLet's keep the conversation going at our December Reflection Gathering on Wed, Dec 9. It's open to everyone, whether or not you made it to a talk. Please let us know you're coming so we can plan ahead.",
       "end_time": "2026-12-09T20:00:00-05:00",
       "external_link": null,
@@ -425,5 +425,5 @@
       "virtual_link": null
     }
   ],
-  "updated": "2026-11-30T19:50:17+00:00"
+  "updated": "2026-12-02T03:47:55+00:00"
 }
