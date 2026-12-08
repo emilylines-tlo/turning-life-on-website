@@ -1,5 +1,5 @@
 {
-  "count": 31,
+  "count": 32,
   "groups": [
     {
       "affiliation": null,
@@ -256,6 +256,17 @@
     },
     {
       "affiliation": null,
+      "city": "Rockport",
+      "display_name": null,
+      "lat": 42.657685,
+      "lon": -70.619732,
+      "name": "Rockport Families for Intentional Tech",
+      "slug": "rockport-families-for-intentional-tech",
+      "state": "MA",
+      "web_url": "https://www.fournorms.com/turning-life-on/rockport-families-for-intentional-tech"
+    },
+    {
+      "affiliation": null,
       "city": "Scituate",
       "display_name": null,
       "lat": 42.2090281,
@@ -343,5 +354,5 @@
       "web_url": "https://www.fournorms.com/turning-life-on/pennsylvania-turning-life-on-chapter"
     }
   ],
-  "updated": "2026-12-07T20:22:40+00:00"
+  "updated": "2026-12-08T19:12:26+00:00"
 }
