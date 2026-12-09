@@ -26,7 +26,7 @@
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQzMywicHVyIjoiYmxvYl9pZCJ9fQ==--97bfcc83df2b921d6f2cf39543c86a903ecfeef9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n\n-Recent meetings with state officials and organization leaders\n-New resources we\u2019ve created\n-Our plans for what comes next\n\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\n\nAll are welcome. Come listen, share, and connect.",
+      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
       "end_time": "2026-12-11T13:00:00-05:00",
       "external_link": null,
       "featured": false,
@@ -396,5 +396,5 @@
       "virtual_link": null
     }
   ],
-  "updated": "2026-12-08T19:12:24+00:00"
+  "updated": "2026-12-09T21:54:33+00:00"
 }
