@@ -1,29 +1,6 @@
 {
-  "count": 14,
+  "count": 12,
   "events": [
-    {
-      "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODkzNiwicHVyIjoiYmxvYl9pZCJ9fQ==--77aaa4c1ec8756c21ba5d2f805c37acee8c39704/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/Dec9-Banner-1800x600.png",
-      "description": "Thank you to everyone who came out to hear Dr. Jared Cooney Horvath in November! Two full rooms of parents, educators, and neighbors learning together.\n\nLet's keep the conversation going at our December Reflection Gathering on Wed, Dec 9. It's open to everyone, whether or not you made it to a talk. Please let us know you're coming so we can plan ahead.",
-      "end_time": "2026-12-09T20:00:00-05:00",
-      "external_link": null,
-      "featured": false,
-      "host_name": "Turning Life On | Lex Kids Be Kids",
-      "host_slug": "lex-kids-be-kids",
-      "host_type": "Group",
-      "host_url": "https://www.fournorms.com/turning-life-on/lex-kids-be-kids",
-      "links": {
-        "api_url": "https://www.fournorms.com/api/v1/events/lex-kids-be-kids-december-gathering-reflection.json",
-        "web_url": "https://www.fournorms.com/events/lex-kids-be-kids-december-gathering-reflection"
-      },
-      "location_name": null,
-      "location_notes": null,
-      "slug": "lex-kids-be-kids-december-gathering-reflection",
-      "start_time": "2026-12-09T18:00:00-05:00",
-      "tags": [],
-      "title": "December Jared Cooney Horvath Gathering Reflection",
-      "virtual": false,
-      "virtual_link": null
-    },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQzMywicHVyIjoiYmxvYl9pZCJ9fQ==--97bfcc83df2b921d6f2cf39543c86a903ecfeef9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
       "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
@@ -51,40 +28,11 @@
       ],
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
-      "virtual_link": "https://meet.google.com/rih-ceub-dth"
-    },
-    {
-      "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQ3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--5e0c2e94233823be57fcb95efa39831355ca8a99/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/tlo-dfs-coalition-meetup-banner.png",
-      "description": "Let's catch up in person to talk intentional tech advocacy. Share your struggles, win, advice with other community leads in a supportive and welcome environment of smart and dedicated advocates. Come for 30 minutes or 2 hours. We'll be here from 10-12 so stop by whenever works for you. Adrienne Principe, Founder of TLO, and other TLO Board Members will be on hand to offer suggestions and gather feedback for future resources. See you there!",
-      "end_time": "2026-12-18T12:00:00-05:00",
-      "external_link": null,
-      "featured": false,
-      "host_name": "Turning Life On",
-      "host_slug": null,
-      "host_type": "Organization",
-      "host_url": "https://www.fournorms.com/turning-life-on",
-      "links": {
-        "api_url": "https://www.fournorms.com/api/v1/events/turning-life-on-coalition-meetup-ac0c3127-dd34-447b-b1a6-2acea920375c.json",
-        "web_url": "https://www.fournorms.com/events/turning-life-on-coalition-meetup-ac0c3127-dd34-447b-b1a6-2acea920375c"
-      },
-      "location_name": null,
-      "location_notes": null,
-      "slug": "turning-life-on-coalition-meetup-ac0c3127-dd34-447b-b1a6-2acea920375c",
-      "start_time": "2026-12-18T10:00:00-05:00",
-      "tags": [
-        "Delay Smartphones",
-        "Delay Social Media",
-        "Phone Free Schools",
-        "Independence And Play",
-        "Ed Tech"
-      ],
-      "title": "Coalition Meetup ",
-      "virtual": false,
-      "virtual_link": null
+      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQzNSwicHVyIjoiYmxvYl9pZCJ9fQ==--4faa7fbab81b04b8d49265604bb18c37ec4fb408/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n\n-Recent meetings with state officials and organization leaders\n-New resources we\u2019ve created\n-Our plans for what comes next\n\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\n\nAll are welcome. Come listen, share, and connect.",
+      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
       "end_time": "2026-12-18T13:00:00-05:00",
       "external_link": null,
       "featured": false,
@@ -109,11 +57,11 @@
       ],
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
-      "virtual_link": "https://meet.google.com/rih-ceub-dth"
+      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODUxNywicHVyIjoiYmxvYl9pZCJ9fQ==--ab4928cde5dfe9b30e5ba2003050676032a88a30/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n\n-Recent meetings with state officials and organization leaders\n-New resources we\u2019ve created\n-Our plans for what comes next\n\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\n\nAll are welcome. Come listen, share, and connect.",
+      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
       "end_time": "2027-01-08T13:00:00-05:00",
       "external_link": null,
       "featured": false,
@@ -138,7 +86,7 @@
       ],
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
-      "virtual_link": "https://meet.google.com/rih-ceub-dth"
+      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODUxOSwicHVyIjoiYmxvYl9pZCJ9fQ==--465718cd6f803d3e7e7a18c74a5bad6ef1d58d9d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/tlo-dfs-coalition-meetup-banner.png",
@@ -171,7 +119,7 @@
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODUyMSwicHVyIjoiYmxvYl9pZCJ9fQ==--8c159c4006d8228355dd5d66876d081434f3e55a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n\n-Recent meetings with state officials and organization leaders\n-New resources we\u2019ve created\n-Our plans for what comes next\n\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\n\nAll are welcome. Come listen, share, and connect.",
+      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
       "end_time": "2027-01-15T13:00:00-05:00",
       "external_link": null,
       "featured": false,
@@ -196,11 +144,11 @@
       ],
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
-      "virtual_link": "https://meet.google.com/rih-ceub-dth"
+      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODUyMywicHVyIjoiYmxvYl9pZCJ9fQ==--30a54736880fab39dc333b8f3a2e7e0d371c6c65/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n\n-Recent meetings with state officials and organization leaders\n-New resources we\u2019ve created\n-Our plans for what comes next\n\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\n\nAll are welcome. Come listen, share, and connect.",
+      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
       "end_time": "2027-01-22T13:00:00-05:00",
       "external_link": null,
       "featured": false,
@@ -225,11 +173,11 @@
       ],
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
-      "virtual_link": "https://meet.google.com/rih-ceub-dth"
+      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODUyNSwicHVyIjoiYmxvYl9pZCJ9fQ==--7c49ac2c90ccb633e4ffcdfadbf4ba69386fd56d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n\n-Recent meetings with state officials and organization leaders\n-New resources we\u2019ve created\n-Our plans for what comes next\n\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\n\nAll are welcome. Come listen, share, and connect.",
+      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
       "end_time": "2027-01-29T13:00:00-05:00",
       "external_link": null,
       "featured": false,
@@ -254,11 +202,11 @@
       ],
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
-      "virtual_link": "https://meet.google.com/rih-ceub-dth"
+      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
     },
     {
       "cover_image_url": null,
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n\n-Recent meetings with state officials and organization leaders\n-New resources we\u2019ve created\n-Our plans for what comes next\n\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\n\nAll are welcome. Come listen, share, and connect.",
+      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
       "end_time": "2027-02-05T13:00:00-05:00",
       "external_link": null,
       "featured": false,
@@ -283,7 +231,7 @@
       ],
       "title": "Turning Life On and Distraction Free Schools MA Joint Call",
       "virtual": true,
-      "virtual_link": "https://meet.google.com/rih-ceub-dth"
+      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
     },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjQ2MywicHVyIjoiYmxvYl9pZCJ9fQ==--614802d5617767dfeaa81d1319688c871532b995/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--811fac06d87b6010350b820c26b2f0d2b0a4c3e2/images.jpg",
@@ -396,5 +344,5 @@
       "virtual_link": null
     }
   ],
-  "updated": "2026-12-09T21:54:33+00:00"
+  "updated": "2026-12-10T23:40:09+00:00"
 }
