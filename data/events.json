@@ -1,35 +1,6 @@
 {
-  "count": 12,
+  "count": 11,
   "events": [
-    {
-      "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQzMywicHVyIjoiYmxvYl9pZCJ9fQ==--97bfcc83df2b921d6f2cf39543c86a903ecfeef9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
-      "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
-      "end_time": "2026-12-11T13:00:00-05:00",
-      "external_link": null,
-      "featured": false,
-      "host_name": "Turning Life On",
-      "host_slug": null,
-      "host_type": "Organization",
-      "host_url": "https://www.fournorms.com/turning-life-on",
-      "links": {
-        "api_url": "https://www.fournorms.com/api/v1/events/turning-life-on-turning-life-on-and-distraction-free-schools-ma-joint-call-d7f51909-eb2e-409e-b0cc-28ad6fa4d856.json",
-        "web_url": "https://www.fournorms.com/events/turning-life-on-turning-life-on-and-distraction-free-schools-ma-joint-call-d7f51909-eb2e-409e-b0cc-28ad6fa4d856"
-      },
-      "location_name": null,
-      "location_notes": null,
-      "slug": "turning-life-on-turning-life-on-and-distraction-free-schools-ma-joint-call-d7f51909-eb2e-409e-b0cc-28ad6fa4d856",
-      "start_time": "2026-12-11T12:00:00-05:00",
-      "tags": [
-        "Delay Smartphones",
-        "Delay Social Media",
-        "Phone Free Schools",
-        "Independence And Play",
-        "Ed Tech"
-      ],
-      "title": "Turning Life On and Distraction Free Schools MA Joint Call",
-      "virtual": true,
-      "virtual_link": "https://meet.google.com/wbu-fqqt-oau"
-    },
     {
       "cover_image_url": "https://www.fournorms.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ODQzNSwicHVyIjoiYmxvYl9pZCJ9fQ==--4faa7fbab81b04b8d49265604bb18c37ec4fb408/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZmlsbCI6WzgwMCwyNTBdfSwicHVyIjoidmFyaWF0aW9uIn19--b95e4de5c6cded4ef9b1fab29539fd5e7898712f/four-norms-coalition-call-banner.png",
       "description": "Join our weekly joint call with Turning Life On and MA-Distraction Free Schools. We\u2019ll share an update on our work to drive change from the statehouse to the classroom, including:\n-Recent meetings with state officials and organization leaders\u00a0\n-New resources we\u2019ve created\u00a0\n-Our plans for what comes next\nThen we\u2019ll hear from our community leads. We\u2019ll talk about what\u2019s working, where you\u2019re stuck, and how we can help each other solve problems and keep moving forward.\nAll are welcome. Come listen, share, and connect.",
@@ -344,5 +315,5 @@
       "virtual_link": null
     }
   ],
-  "updated": "2026-12-10T23:40:09+00:00"
+  "updated": "2026-12-12T00:00:19+00:00"
 }
