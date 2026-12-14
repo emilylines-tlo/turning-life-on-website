@@ -22,6 +22,7 @@ There is no staging step, so check before you push.
 | `events.html` | Events | Live: upcoming events grid |
 | `support.html` | Support | Static copy |
 | `jch.html` | Dr. Jared Cooney Horvath speaker event | Static copy; dates and registration links read from `data/events.json` (not in the navigation). **Follows the event design, not the site's usual look** — see below |
+| `screenings.html` | 2027 community movie screenings (Your Attention Please, Screenagers: Generation AI) | Static copy; linked from a banner at the top of `events.html` (not in the navigation). Sudbury's date reads from `data/events.json`; other cards say "Date coming soon" until added. Follows the flyer design, scoped under `body.films`, like `jch.html` |
 | `community-grants/` | Community Grants | Static copy (not in the navigation) |
 | `privacy/` | Privacy policy | Static copy |
 | `pact/` | Community pact | Placeholder until the statewide pact is live |

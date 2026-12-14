@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Movie Screenings &middot; Turning Life On</title>
+<meta name="description" content="Free community screenings of Your Attention Please and Screenagers: Generation AI across Massachusetts in 2027. Pick a film and a night, and leave ready to make a difference in your family and your community.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Mulish:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* ---------------------------------------------------------------------------
+   The 2027 community movie screenings page.
+
+   Like jch.html, this page follows its approved event design (the flyer):
+   navy, teal and orange cards on cream. Everything is scoped under .films so
+   none of it reaches another page. Card colour says which film a community is
+   showing: navy = Your Attention Please, teal = Screenagers: Generation AI,
+   slate = film not yet chosen.
+   --------------------------------------------------------------------------- */
+.films{
+  --f-navy:#2B3A4A; --f-teal:#1F8A80; --f-slate:#3C5468;
+  --f-cream:#F8F6F1; --f-gold:#FFC24D;
+}
+.films main .wrap{max-width:1100px}
+.films main h1,.films main h2{text-wrap:balance}
+.films .cream{background:var(--f-cream)}
+.films .eyebrow-t{font-family:'Poppins',sans-serif;font-weight:600;font-size:14px;color:var(--teal-d);margin-bottom:8px}
+.films h1{font-size:clamp(34px,5vw,52px);line-height:1.08;margin-bottom:16px}
+.films h1 em,.films h2 em{color:var(--teal)}
+.films .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+
+/* hero */
+.films .fhero{padding:64px 0;background:var(--f-cream)}
+.films .fhero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.films .fhero .lede{margin-top:0}
+.films .film-stack{display:grid;gap:14px}
+.films .film{background:#fff;border-radius:14px;padding:20px 22px;border-left:6px solid var(--f-navy)}
+.films .film.b{border-left-color:var(--f-teal)}
+.films .tag{font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.films .film h3{font-size:19px;margin:2px 0 4px}
+.films .film .by{font-size:13px;color:var(--muted);margin-bottom:6px}
+.films .film p{font-size:15px;color:var(--body)}
+
+/* boxes */
+.films .grid4f{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.films .fbox{background:var(--f-cream);border-radius:14px;padding:22px}
+.films .cream .fbox{background:#fff}
+.films .fbox h3{font-size:18px;margin-bottom:6px}
+.films .fbox p{font-size:15px}
+.films .ico{width:44px;height:44px;border-radius:50%;border:1.5px solid #9CCFCB;display:grid;place-items:center;background:#fff;margin-bottom:12px}
+.films .ico svg{width:20px;height:20px;stroke:var(--slate);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* take-home list */
+.films .takeaways{list-style:none;margin-top:28px;display:grid;gap:14px}
+.films .takeaways li{display:flex;gap:14px;background:#fff;border-radius:14px;padding:18px 20px}
+.films .takeaways li.lead{border:2px solid var(--teal)}
+.films .takeaways .num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Poppins',sans-serif;font-weight:700;display:grid;place-items:center}
+.films .takeaways li.lead .num{background:var(--orange)}
+.films .takeaways h3{font-size:18px;margin-bottom:4px}
+
+/* about the films */
+.films .about-films{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+.films .about-films h3{font-size:24px}
+.films .about-films .meta{font-size:13px;color:var(--muted);margin:2px 0 10px}
+.films .about-films ul{margin:10px 0 0 20px;font-size:15px;color:var(--body)}
+
+/* screenings */
+.films .key{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px}
+.films .key span{display:inline-flex;align-items:center;gap:7px}
+.films .key i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.films .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.films .fcard{border-radius:14px;color:#fff;padding:22px;display:flex;flex-direction:column}
+.films .fcard.yap{background:var(--f-navy)} .films .fcard.scr{background:var(--f-teal)} .films .fcard.tba{background:var(--f-slate)}
+.films .fcard p{color:#fff;font-size:15px;margin-top:6px}
+.films .pill{display:inline-block;font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);border-radius:999px;padding:4px 11px}
+.films .status{font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--f-gold);margin-left:6px}
+.films .fcard .date{font-family:'Poppins',sans-serif;font-size:23px;font-weight:700;margin-top:10px}
+.films .fcard .date.soon{color:#D6DEE5;font-style:italic;font-weight:600}
+.films .fcard .time{color:var(--f-gold)}
+.films .fcard .spacer{flex:1;min-height:16px}
+.films .fcard .btn{align-self:flex-start}
+.films .format{text-align:center;margin-top:22px}
+
+.films .next{background:#FBEFC9}
+.films .splitf{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.films .splitf h2{font-size:26px}
+
+@media (max-width:860px){
+  .films .fhero .wrap,.films .about-films,.films .splitf,.films .cards{grid-template-columns:1fr}
+  .films .grid4f{grid-template-columns:1fr 1fr}
+  .films .fhero{padding:44px 0}
+}
+@media (max-width:520px){ .films .grid4f{grid-template-columns:1fr} }
+</style>
+</head><body class="films">
+<!--SHELL:nav-->
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Turning Life On, home">
+      <img src="assets/img/logo.png" width="350" height="80" alt="Turning Life On: keep tech in check">
+    </a>
+    <nav id="nav" aria-label="Main">
+      <button class="menubtn" id="menubtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navlist">Menu</button>
+      <ul id="navlist">
+        <li><a class="navlink" href="index.html">Home</a></li>
+        <li><a class="navlink" href="about.html">About</a></li>
+        <li><a class="navlink" href="communities.html">Communities</a></li>
+        <li><a class="navlink" href="learn.html">Learn</a></li>
+        <li><a class="navlink" href="get-involved.html">Get Involved</a></li>
+        <li><a class="navlink" href="events.html">Events</a></li>
+        <li><a class="navlink" href="support.html">Support</a></li>
+        <li><a class="btn btn-orange btn-sm" href="#join">Join Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!--/SHELL:nav-->
+<main id="main">
+
+  <section class="fhero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow-t">Free community screenings across Massachusetts</p>
+        <h1>See the Film. <em>Join Your Community.</em> Change the Norms.</h1>
+        <p class="lede">Phones grabbed our kids' attention. Now AI wants their trust. Communities across Massachusetts are hosting free screenings of two powerful new documentaries. Pick the film and night that work for you, and leave ready to make a difference in your family and your community.</p>
+        <div class="btns">
+          <a class="btn btn-orange" href="#screenings">Find a screening near you</a>
+          <a class="btn btn-orange" href="#films">About the films</a>
+        </div>
+      </div>
+      <div class="film-stack">
+        <div class="film">
+          <div class="tag">Film one</div>
+          <h3>Your Attention Please</h3>
+          <div class="by">Directed by Sara Robin &middot; 2026 &middot; ages 13+</div>
+          <p>The film that gets people moving. Parents, Gen Z reformers, and tech insiders working to take our attention back.</p>
+        </div>
+        <div class="film b">
+          <div class="tag">Film two</div>
+          <h3>Screenagers: Generation AI</h3>
+          <div class="by">From Dr. Delaney Ruston and Lisa Tabb &middot; 2026 &middot; grade 6+</div>
+          <p>How AI has moved into kids' friendships, schoolwork, and wellbeing, and a hopeful path forward.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s">
+    <div class="wrap">
+      <div class="kick">Why these films, why now</div>
+      <h2>Change happens when a <em>whole community</em> sees the same thing.</h2>
+      <p class="lede">A screening isn't just a movie night. It's how a room full of people who care about kids gets on the same page, at the same time.</p>
+      <div class="grid4f">
+        <div class="fbox">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
+          <h3>Parents</h3>
+          <p>See what's really shaping your child's day, from the feed to the chatbot. You'll stop second-guessing yourself and find out you're far from the only one asking these questions.</p>
+        </div>
+        <div class="fbox">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></div>
+          <h3>Educators</h3>
+          <p>See how phone-free schools are working and what AI is doing to learning and relationships. Walk away better prepared for the classroom and district decisions coming your way.</p>
+        </div>
+        <div class="fbox">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.5 1-4.5 4-4.5"/></svg></div>
+          <h3>Community members</h3>
+          <p>Coaches, pediatricians, librarians, faith leaders, grandparents: kids take their cues from all of us. New norms stick when the whole community moves together.</p>
+        </div>
+        <div class="fbox">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/></svg></div>
+          <h3>State leaders</h3>
+          <p>Massachusetts is putting phone-free schools into practice and deciding how to guide AI in classrooms. Hear directly from the families these decisions affect.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s cream">
+    <div class="wrap">
+      <div class="kick">For parents</div>
+      <h2>What you'll <em>take home</em></h2>
+      <ol class="takeaways">
+        <li class="lead"><span class="num">1</span><div><h3>A local group of parents who want what you want</h3><p>The most important thing you'll take home. Change is hard alone and much easier together. You'll meet the parents leading your local group and learn how to join them, so the rules at your house aren't the only rules in your community. When families agree on norms together, like waiting on smartphones and keeping school days focused, every kid benefits.</p></div></li>
+        <li><span class="num">2</span><div><h3>A clear picture, without the panic</h3><p>How apps are designed to hold attention, what AI chatbots and AI "friends" are doing in kids' lives, and why it isn't a personal failing when it's hard to keep up.</p></div></li>
+        <li><span class="num">3</span><div><h3>Real stories of families and schools getting it right</h3><p>Phone-free schools, teens choosing to unplug together, and parents who changed the rules. Proof that things can get better.</p></div></li>
+        <li><span class="num">4</span><div><h3>Words for the conversations at home</h3><p>Questions and conversation starters to bring up attention, AI, and online life with your kids, whatever their age.</p></div></li>
+        <li><span class="num">5</span><div><h3>Practical steps you can start this week</h3><p>Simple family agreements, healthy defaults, and free Turning Life On resources from our <a href="learn.html">Learn</a> page.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="s" id="films">
+    <div class="wrap">
+      <div class="kick">About the films</div>
+      <h2>One looks at <em>today</em>. One looks at <em>what's next</em>.</h2>
+      <p class="lede">Each community is showing one of these films. You're welcome at any screening, so choose the one that fits your schedule and interests. Or come to both!</p>
+      <div class="about-films">
+        <div class="fbox">
+          <div class="tag">Film one</div>
+          <h3>Your Attention Please</h3>
+          <p class="meta">Directed by Sara Robin &middot; 2026 &middot; about 1 hr 37 min &middot; ages 13+</p>
+          <p>Big Tech profits from our focus. This film follows the people pushing back: parents, Gen Z reformers, and tech whistleblowers who believe we can redesign technology to serve us instead. It's the film that turns worry into action. Come if you're ready to do something.</p>
+          <ul>
+            <li>Kristin Bride's fight for change after losing her son</li>
+            <li>Trisha Prabhu, who codes tools to stop cyberbullying</li>
+            <li>A phone-free high school and a Gen Z offline club</li>
+            <li>Voices including Frances Haugen, Dr. Vivek Murthy, Tristan Harris, Sherry Turkle, and Cal Newport</li>
+          </ul>
+        </div>
+        <div class="fbox">
+          <div class="tag">Film two</div>
+          <h3>Screenagers: Generation AI</h3>
+          <p class="meta">From Dr. Delaney Ruston and Lisa Tabb &middot; 2026 &middot; 60 min &middot; grade 6 and up</p>
+          <p>From the team behind the original <i>Screenagers</i>, this film looks at how quickly AI has moved into young people's lives and what that means for their relationships, learning, and wellbeing. A great one to watch with your middle or high schooler and talk about on the way home.</p>
+          <ul>
+            <li>Kids turning to AI chatbots for friendship and emotional support</li>
+            <li>Deepfakes and new forms of online harassment</li>
+            <li>What AI is changing about how kids learn</li>
+            <li>A hopeful path forward for families and schools</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s cream" id="screenings">
+    <div class="wrap">
+      <div class="kick">Choose your screening</div>
+      <h2>Screenings in communities <em>across Massachusetts</em></h2>
+      <p class="lede">Each community shows one film. Everyone's welcome at any screening, from any community. All screenings are free.</p>
+      <div class="key"><span><i style="background:var(--f-navy)"></i>Your Attention Please</span><span><i style="background:var(--f-teal)"></i>Screenagers: Generation AI</span><span><i style="background:var(--f-slate)"></i>Film to be announced</span></div>
+      <div class="cards">
+        <!-- Sudbury: the date and time are read from data/events.json (see the
+             script at the bottom). The venue lives here because Four Norms
+             returns location_name as null. -->
+        <div class="fcard yap" id="sudbury">
+          <div><span class="pill">Sudbury</span><span class="status">Registration open</span></div>
+          <div class="date" data-ev="sudbury-for-digital-balance-your-attention-please-film-screening-and-community-conversation">Date coming soon</div>
+          <div class="time" data-evtime></div>
+          <p><b>Your Attention Please</b> &middot; ages 13+</p>
+          <p><b>Goodnow Library</b><br>21 Concord Road, Sudbury, MA</p>
+          <p>Hosted by Sudbury for Digital Balance &middot; Panel discussion to follow</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="https://www.fournorms.com/events/sudbury-for-digital-balance-your-attention-please-film-screening-and-community-conversation" target="_blank" rel="noopener">Get free tickets</a>
+        </div>
+        <div class="fcard scr">
+          <div><span class="pill">Acton-Boxborough</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Screenagers: Generation AI</b> &middot; grade 6+</p>
+          <p><b>R.J. Grey Middle School</b><br>Acton, MA</p>
+          <p>Hosted by SBS Acton and Reconnect NV &middot; Panel discussion to follow</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard scr">
+          <div><span class="pill">Harvard</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Screenagers: Generation AI</b> &middot; grade 6+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by CLASS Harvard</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard scr">
+          <div><span class="pill">Concord</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Screenagers: Generation AI</b> &middot; grade 6+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by The Intentional Tech Coalition</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard yap">
+          <div><span class="pill">Needham</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Your Attention Please</b> &middot; ages 13+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by Let Kids Be Kids</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard yap">
+          <div><span class="pill">Boston</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Your Attention Please</b> &middot; ages 13+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by SBS Boston</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard scr">
+          <div><span class="pill">Wellesley</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Screenagers: Generation AI</b> &middot; grade 6+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by Beyond Screens Wellesley</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard scr">
+          <div><span class="pill">Scituate</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Screenagers: Generation AI</b> &middot; grade 6+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by South Shore Digital Wellness</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard scr">
+          <div><span class="pill">Lincoln</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Screenagers: Generation AI</b> &middot; grade 6+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by Lincoln Wait</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard scr">
+          <div><span class="pill">Northampton</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p><b>Screenagers: Generation AI</b> &middot; grade 6+</p>
+          <p>Location coming soon</p>
+          <p>Hosted by Reconnect Western MA</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard tba">
+          <div><span class="pill">Natick</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p>Film to be announced</p>
+          <p>Location coming soon</p>
+          <p>Hosted by Schools Beyond Screens</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+        <div class="fcard tba">
+          <div><span class="pill">Rockport</span></div>
+          <div class="date soon">Date coming soon</div>
+          <p>Film to be announced</p>
+          <p>Location coming soon</p>
+          <p>Hosted by Rockport for Intentional Tech</p>
+          <div class="spacer"></div>
+          <a class="btn btn-orange" href="#join">Get updates</a>
+        </div>
+      </div>
+      <p class="format"><b>Free to attend.</b> Some screenings include a panel with local guests. Kids are welcome at the ages shown for each film.</p>
+    </div>
+  </section>
+
+  <section class="s">
+    <div class="wrap">
+      <div class="kick">Hosting partners</div>
+      <h2>Funded by Turning Life On. <em>Hosted by local parents.</em></h2>
+      <p class="lede">Want to bring a screening to your community? <a href="mailto:adrienne@turninglifeon.org">Talk with us</a>.</p>
+    </div>
+  </section>
+
+  <section class="s next">
+    <div class="wrap">
+      <div class="kick">What's next</div>
+      <h2>Coming in February: <em>Natasha Singer</em></h2>
+      <p class="lede">Our speaker series continues. Date and location coming soon.</p>
+    </div>
+  </section>
+
+  <section class="s cream">
+    <div class="wrap splitf">
+      <div class="fbox">
+        <h2>Join the movement</h2>
+        <p>Get a short monthly email, events near you, and a heads-up when there's something you can do.</p>
+        <div class="btns"><a class="btn btn-orange" href="#join">Sign up</a></div>
+      </div>
+      <div class="fbox">
+        <h2>Free for families, thanks to you</h2>
+        <p>Turning Life On is paying for every screening so no family has to. If the film moves you, a donation of any size helps us bring it to more communities. Turning Life On is a 501(c)(3).</p>
+        <div class="btns"><a class="btn btn-orange" href="https://www.paypal.com/donate/?hosted_button_id=89ZVGH9W45QZ6" target="_blank" rel="noopener">Donate</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="join">
+    <div class="wrap">
+      <div class="kick">Stay connected</div>
+      <h2>hear when screenings near you are set</h2>
+      <p class="lede">Choose "Stay in the loop," and we'll let you know when there's a screening near you.</p>
+      <div class="joinwrap" data-joinform>
+        <noscript><p>Please email <a href="mailto:info@turninglifeon.org">info@turninglifeon.org</a> and we'll be in touch.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+</main>
+<!--SHELL:footer-->
+<footer>
+  <div class="wrap">
+    <div class="ftop">
+      <p><b>Turning Life On.</b> A registered 501(c)(3) nonprofit. Your support helps us do more in more communities.</p>
+      <div class="fbtns">
+        <a class="btn btn-orange btn-sm" href="https://www.paypal.com/donate/?hosted_button_id=89ZVGH9W45QZ6" target="_blank" rel="noopener">Donate</a>
+        <a class="btn btn-ghost btn-sm" href="#join">Sign up</a>
+      </div>
+    </div>
+    <ul class="flinks">
+      <li>Concord, MA</li>
+      <li><a href="mailto:info@turninglifeon.org">info@turninglifeon.org</a></li>
+      <li><a href="mailto:adrienne@turninglifeon.org">Talk with us</a></li>
+      <li><a href="https://www.instagram.com/tlo_turninglifeon/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/turninglifeon" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://papa.fournorms.com/turning-life-on" target="_blank" rel="noopener">Community Portal</a></li>
+      <li><a href="privacy/">Privacy policy</a></li>
+    </ul>
+    <p class="disc">This website is provided for educational and informational purposes only and does not constitute medical advice or professional services. Always seek the advice of your doctor or other qualified health provider regarding a medical condition. If you think you may have a medical emergency, call 911 or go to the nearest emergency room immediately. &copy;2026 Turning Life On.</p>
+  </div>
+</footer>
+<!--/SHELL:footer-->
+<script src="assets/nearby.js"></script>
+<script src="assets/join.js"></script>
+<script src="assets/site.js"></script>
+<script>
+/* Screening dates come from data/events.json so they can't drift from Four
+   Norms. A card whose event isn't in the data keeps "Date coming soon". */
+(function(){
+  var cells = document.querySelectorAll('[data-ev]');
+  if (!cells.length) return;
+  TLO.loadJSON('data/events.json').then(function(d){
+    var bySlug = {};
+    (d.events || []).forEach(function(ev){ bySlug[ev.slug] = ev; });
+    cells.forEach(function(el){
+      var ev = bySlug[el.getAttribute('data-ev')];
+      if (!ev) return;
+      var start = new Date(ev.start_time);
+      if (isNaN(start)) return;
+      el.textContent = start.toLocaleDateString('en-US', {weekday:'long', month:'long', day:'numeric', year:'numeric', timeZone:'America/New_York'});
+      var t = el.parentNode.querySelector('[data-evtime]');
+      if (t) t.textContent = start.toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit', timeZone:'America/New_York'});
+    });
+  }).catch(function(){});
+})();
+</script>
+</body></html>
