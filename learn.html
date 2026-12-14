@@ -14,6 +14,17 @@
 .headlines li{background:var(--mist);border-left:4px solid var(--teal);padding:18px 22px;font-size:16.5px;color:var(--body)}
 .headlines b{color:var(--slate);font-family:'Poppins',sans-serif;font-weight:600}
 .headlines .links{display:flex;margin-top:8px}
+.lawbox{background:#fff;border:2px solid var(--teal);padding:24px 26px;margin-top:22px;max-width:900px}
+.lawbox h3{font-size:21px;margin-bottom:12px}
+.lawbox h4{font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;color:var(--teal-d);margin:14px 0 6px}
+.lawbox .lawcols{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.lawbox ul{margin:0 0 0 18px;font-size:15.5px;color:var(--body)}
+.lawbox ul li{margin-bottom:6px}
+.lawbox ul.dates{list-style:none;margin-left:0}
+.lawbox ul.dates b{display:block;color:var(--slate);font-family:'Poppins',sans-serif;font-weight:600}
+.lawbox p{font-size:15.5px}
+.lawbox .links{display:flex;flex-wrap:wrap;margin-top:16px}
+@media (max-width:760px){ .lawbox .lawcols{grid-template-columns:1fr;gap:0} }
 .stand{margin-top:30px;font-size:17px;max-width:75ch}
 .stand .more{margin-left:6px}
 #recordings .linklist{max-width:900px}
@@ -145,11 +156,40 @@
       </div>
       <ul class="headlines">
         <li><b>Big tech is losing in court.</b> Juries have ruled against Meta, and Meta has settled with state attorneys general over designing its apps to hook young users. <span class="links"><a class="more" href="https://www.fournorms.com/organizations/turning-life-on/library/tlo-meta-settlement-briefing" target="_blank" rel="noopener">Read our briefing</a></span></li>
-        <li><b>Phone-free schools are close.</b> Both chambers of the Massachusetts Legislature have voted for bell-to-bell, phone-free schools, but the final bill is stuck in conference committee. <span class="links"><a class="more" href="https://www.fournorms.com/organizations/turning-life-on/library/tlo-where-massachusetts-stands-phone-free-schools-and-social-media" target="_blank" rel="noopener">Where Massachusetts stands</a><a class="more" href="https://www.fournorms.com/actions/tlo-finish-phone-free-schools-now" target="_blank" rel="noopener">Take action</a></span></li>
         <li><b>Big districts are pausing AI.</b> New York City and Los Angeles have paused student AI use. <span class="links"><a class="more" href="https://www.fournorms.com/campaigns/massachusetts-hq-pause-ai-in-all-massachusetts-schools" target="_blank" rel="noopener">Sign the petition</a></span></li>
         <li><b>Where we stand.</b> Our platform on phones, social media, gaming, school tech and AI, with age-by-age guidance. <span class="links"><a class="more" href="https://www.fournorms.com/organizations/turning-life-on/library/tlo-where-we-stand-on-tech" target="_blank" rel="noopener">Where We Stand on Tech</a></span></li>
+        <li><b>Phone-free schools passed!</b> On December 10, the Massachusetts House and Senate unanimously passed S.3315, which makes the whole school day phone-free and turns on safer social media settings for kids. It now goes to Governor Healey for her signature. Before the vote, Senator Cynthia Creem thanked Turning Life On and the Becca Schmill Foundation on the Senate floor. Please take a minute to thank your legislators and the conference committee that finished the bill. <span class="links"><a class="more" href="https://www.fournorms.com/actions/tlo-finish-phone-free-schools-now" target="_blank" rel="noopener">Thank your legislators</a><a class="more" href="https://drive.google.com/file/d/1uaEwpMNVmmqgolKWJALH2qqv_oT6ME_4/view" target="_blank" rel="noopener">Read our briefing</a><a class="more" href="https://malegislature.gov/Events/Sessions/Detail/7838" target="_blank" rel="noopener">Watch Senator Creem (about 17 minutes in)</a></span></li>
       </ul>
-      <p class="src">Sources: <a href="https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict" target="_blank" rel="noopener">NPR, March 2026</a>; <a href="https://www.mass.gov/news/ag-campbell-reaches-landmark-settlement-with-meta-that-requires-design-changes-to-protect-massachusetts-young-people-from-social-media-harms" target="_blank" rel="noopener">Massachusetts Attorney General's Office, August 2026</a>; <a href="https://malegislature.gov/Bills/194/S2581" target="_blank" rel="noopener">Massachusetts Legislature, S.2581</a>; <a href="https://www.k12dive.com/news/a-summer-of-ai-bans-in-schools/829862/" target="_blank" rel="noopener">K-12 Dive, September 2026</a>.</p>
+      <div class="lawbox">
+        <h3>What the new law means for your family</h3>
+        <div class="lawcols">
+          <div>
+            <h4>In school</h4>
+            <ul>
+              <li>No personal phones, smartwatches or earbuds from the first bell to the last, including lunch, recess and passing time.</li>
+              <li>Every district needs secure phone storage and a way for parents and students to reach each other during the day.</li>
+              <li>School laptops are for schoolwork only, and no student can be suspended or expelled over phone rules.</li>
+            </ul>
+            <h4>On social media</h4>
+            <ul>
+              <li>Safer settings on by default for anyone not confirmed as an adult: no algorithm-driven feeds, endless scroll, autoplay or overnight notifications.</li>
+              <li>The most habit-forming apps can't give accounts to children under 14.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Key dates</h4>
+            <ul class="dates">
+              <li><b>June 1, 2027</b> The state releases its model phone policy</li>
+              <li><b>Sept. 1, 2027</b> District phone policies are due</li>
+              <li><b>Jan. 1, 2028</b> Social media rules take effect</li>
+            </ul>
+            <h4>How you can help</h4>
+            <p>The law sets a minimum, and districts can go further. Every school committee must take public input before adopting its policy, so show up and bring our updated model policy.</p>
+          </div>
+        </div>
+        <div class="links"><a class="more" href="https://drive.google.com/file/d/1uaEwpMNVmmqgolKWJALH2qqv_oT6ME_4/view" target="_blank" rel="noopener">Read the full briefing</a><a class="more" href="https://www.fournorms.com/actions/tlo-finish-phone-free-schools-now" target="_blank" rel="noopener">Thank your legislators</a></div>
+      </div>
+      <p class="src">Sources: <a href="https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict" target="_blank" rel="noopener">NPR, March 2026</a>; <a href="https://www.mass.gov/news/ag-campbell-reaches-landmark-settlement-with-meta-that-requires-design-changes-to-protect-massachusetts-young-people-from-social-media-harms" target="_blank" rel="noopener">Massachusetts Attorney General's Office, August 2026</a>; <a href="https://malegislature.gov/Bills/194/S3315" target="_blank" rel="noopener">Massachusetts Legislature, S.3315, December 2026</a>; <a href="https://malegislature.gov/Events/Sessions/Detail/7838" target="_blank" rel="noopener">Massachusetts Senate session, December 10, 2026</a>; <a href="https://www.k12dive.com/news/a-summer-of-ai-bans-in-schools/829862/" target="_blank" rel="noopener">K-12 Dive, September 2026</a>.</p>
     </div>
   </section>
 
