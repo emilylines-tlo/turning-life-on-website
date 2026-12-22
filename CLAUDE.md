@@ -142,6 +142,7 @@ Then open http://localhost:8000. Stop it with Ctrl-C.
 - **Shared CSS lives in `assets/site.css`**; each page's own `<style>` block
   holds only what is specific to that page. Brand colors are the variables at
   the top of `site.css`.
+- **Search basics are stamped in by `python3 scripts/make-seo.py`**: each page's canonical address and share preview, the home page's JSON-LD, `sitemap.xml` and `robots.txt`. Run it after adding a page (add it to `PAGES` first) or changing a title or description.
 - **The header and footer are stamped in by `python3 scripts/apply-shell.py`.**
   Change the navigation or footer there, run it, and every page updates.
 - **Shared JavaScript lives in `assets/nearby.js`** (`TLO.esc`, `TLO.miles`,
