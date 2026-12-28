@@ -28,7 +28,7 @@ There is no staging step, so check before you push.
 | `pact/` | Community pact | Placeholder until the statewide pact is live |
 | `smartphone-alternatives/` | Smartphone Alternatives | Static copy from Tech-Wise Arlington's research (not in the navigation) |
 
-`google6aa318baa7f46e1c.html` verifies the site in Google Search Console. **Never delete or rename it**, or Search Console loses access.
+`google6aa318baa7f46e1c.html` and the `google-site-verification` meta tag in `index.html` (just above the SEO block) verify the site in Google Search Console. **Never delete or rename either one**, or Search Console loses access.
 
 `attend.html`, `network.html`, `resources.html`, `take-action.html` and
 `turning-life-on-resources/smartphone-alternatives/` are redirects from older
